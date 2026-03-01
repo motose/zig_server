@@ -1,0 +1,2 @@
+#include <mysql/mysql.h>
+#include <microhttpd.h>
